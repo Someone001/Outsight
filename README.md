@@ -49,21 +49,27 @@ For full details, see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Screenshots
 
-Genuine screenshots captured from a running local OUTSIGHT `v0.1.0` instance (`1440×900`, headless Chrome, real SQLite data and genuine empty states):
+> **Note:** These screenshots were captured from a running local OUTSIGHT `v0.1.0` instance (`1440×900`, headless Chrome) populated with **synthetic example data** (`example.org` / `example.net`, RFC 2606 / RFC 5737 documentation addresses, and placeholder demo tokens). They do **not** represent live scan results.
 
-| Overview Dashboard | Infrastructure Graph |
+| Overview Dashboard | Domains & Scan Management |
 | :---: | :---: |
-| ![OUTSIGHT Overview Dashboard](docs/images/01-overview.png) | ![OUTSIGHT Infrastructure Graph](docs/images/07-infrastructure-graph.png) |
+| ![OUTSIGHT Overview Dashboard](docs/images/01-overview.png) | ![OUTSIGHT Domains and Scans](docs/images/02-domains-and-scans.png) |
 
-| Asset Inventory | Asset Details & DNS Observations |
+| Asset Inventory | Asset Details & Observations |
 | :---: | :---: |
 | ![OUTSIGHT Asset Inventory](docs/images/03-assets-inventory.png) | ![OUTSIGHT Asset Details](docs/images/04-asset-details.png) |
 
-| Investigations | Reports & Exports |
+| Findings & Risk Overview | Investigations |
 | :---: | :---: |
-| ![OUTSIGHT Investigations](docs/images/06-investigations.png) | ![OUTSIGHT Reports](docs/images/09-reports.png) |
+| ![OUTSIGHT Findings](docs/images/05-findings.png) | ![OUTSIGHT Investigations](docs/images/06-investigations.png) |
 
-Additional captured views are stored in `docs/images/` (`05-findings.png`, `08-monitoring-schedules.png`).
+| Infrastructure Graph | Monitoring & Schedules |
+| :---: | :---: |
+| ![OUTSIGHT Infrastructure Graph](docs/images/07-infrastructure-graph.png) | ![OUTSIGHT Monitoring and Schedules](docs/images/08-monitoring-schedules.png) |
+
+| Reports & Exports |
+| :---: |
+| ![OUTSIGHT Reports](docs/images/09-reports.png) |
 
 ## Technology Stack
 
